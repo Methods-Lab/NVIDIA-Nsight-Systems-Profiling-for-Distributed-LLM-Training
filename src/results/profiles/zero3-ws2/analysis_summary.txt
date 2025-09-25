@@ -1,0 +1,172 @@
+Profiling session duration: 02:00.509
+Report file	./zero3_ws2_rank0_20260106_195614.nsys-rep
+Report size	17.93 MiB
+Report capture time	1/6/2026, 19:56:14
+Number of events collected	1.053.649
+Total number of threads	135
+Host computer	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-1
+Imported from	/tmp/nsys-report-f9ce.qdstrm
+Import host computer	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-1
+Session activities	
+Configuration: nsys profile --output=/results/profiles/zero3_ws2_rank0_20260106_195614 --trace=cuda,nvtx,osrt,cudnn,cublas --cuda-memory-usage=true --sample=cpu --cpuctxsw=process-tree --force-overwrite=true python -u /app/benchmarking/train_harness.py --strategy zero3 --world-size 2 --rank 0 --local-rank 0 --master-addr 10.0.10.23 --master-port 29500 --seq-len 2048 --tier A --steps 30 --warmup-steps 5 --per-device-batch 1 --grad-accum 4 --results-dir /results --synthetic --deepspeed-config /app/configs/deepspeed/zero3.json. See Analysis options
+Launch: python -u /app/benchmarking/train_harness.py --strategy zero3 --world-size 2 --rank 0 --local-rank 0 --master-addr 10.0.10.23 --master-port 29500 --seq-len 2048 --tier A --steps 30 --warmup-steps 5 --per-device-batch 1 --grad-accum 4 --results-dir /results --synthetic --deepspeed-config /app/configs/deepspeed/zero3.json
+Start: Profiling is started from nsys (56) (CLI)
+Process exit: With exit code 0
+Stop: Stopped when last profiled process exited
+ Show report file in folder
+
+
+
+oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-1 (0:0)
+Target
+Hostname	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-1
+Local time at t=0	2026-01-06T20:56:14.653
+UTC time at t=0	2026-01-06T19:56:14.653Z
+Platform	Linux
+OS	Ubuntu 22.04.3 LTS
+Hardware platform	x86_64
+Serial number	Local (CLI)
+CPU description	Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz
+GPU descriptions	NVIDIA A10
+NVIDIA driver version	580.82.07
+Max EMC frequency	1,60 GHz
+CPU context switch	supported
+GPU context switch	supported
+Guest VM id	0
+Tunnel traffic through SSH	no
+Timestamp counter	not supported
+Linux paranoid level	2
+System UID	pid:[4026533319]
+Profiling session UUID	ffbfa3a4-2dc2-44c4-89dd-130a36d29d4b
+Target name	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-1
+Process summary
+ The processes CPU utilization is inferred from OS runtime libraries traces. It is inaccurate.
+
+Process ID	Name	Arguments	Estimated CPU utilization
+189	/usr/lib/gcc/x86_64-linux-gnu/11/cc1plus	-quiet -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -imultiarch x86_64-linux-gnu -MMD fused_adam_frontend.d -MF fused_adam_frontend.o.d -MQ fused_adam_frontend.o -D_GNU_SOURCE -D TORCH_EXTENSION_NAME=fused_adam -D TORCH_API_INCLUDE_EXTENSION_H -D PYBIND11_COMPILER_TYPE="_gcc" -D PYBIND11_STDLIB="_libstdcpp" -D PYBIND11_BUILD_ABI="_cxxabi1011" -D _GLIBCXX_USE_CXX11_ABI=0 -D VERSION_GE_1_1 -D VERSION_GE_1_3 -D VERSION_GE_1_5 -D BF16_AVAILABLE -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/fused_adam_frontend.cpp -quiet -dumpbase fused_adam_frontend.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -g -O3 -Wno-reorder -std=c++17 -std=c++17 -fPIC -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccBSoPQt.s	32,98%
+88	python	-u /app/benchmarking/train_harness.py --strategy zero3 --world-size 2 --rank 0 --local-rank 0 --master-addr 10.0.10.23 --master-port 29500 --seq-len 2048 --tier A --steps 30 --warmup-steps 5 --per-device-batch 1 --grad-accum 4 --results-dir /results --synthetic --deepspeed-config /app/configs/deepspeed/zero3.json	32,60%
+225	cicc	--c++17 --gnu_version=110400 --display_error_number --orig_src_file_name /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu --orig_src_path_name /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu --allow_managed --relaxed_constexpr -arch compute_86 -m64 --no-version-ident -ftz=1 -prec_div=0 -prec_sqrt=0 -fmad=1 -fast-math --gen_div_approx_ftz --include_file_name tmpxft_000000b6_00000000-3_multi_tensor_adam.fatbin.c -generate-line-info -tused --module_id_file_name /tmp/tmpxft_000000b6_00000000-4_multi_tensor_adam.module_id --gen_c_file_name /tmp/tmpxft_000000b6_00000000-6_multi_tensor_adam.cudafe1.c --stub_file_name /tmp/tmpxft_000000b6_00000000-6_multi_tensor_adam.cudafe1.stub.c --gen_device_file_name /tmp/tmpxft_000000b6_00000000-6_multi_tensor_adam.cudafe1.gpu /tmp/tmpxft_000000b6_00000000-7_multi_tensor_adam.cpp1.ii -o /tmp/tmpxft_000000b6_00000000-6_multi_tensor_adam.ptx	11,28%
+211	cudafe++	--c++17 --gnu_version=110400 --display_error_number --orig_src_file_name /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu --orig_src_path_name /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu --allow_managed --relaxed_constexpr --m64 --parse_templates --gen_c_file_name /tmp/tmpxft_000000b6_00000000-6_multi_tensor_adam.cudafe1.cpp --stub_file_name tmpxft_000000b6_00000000-6_multi_tensor_adam.cudafe1.stub.c --gen_module_id_file --module_id_file_name /tmp/tmpxft_000000b6_00000000-4_multi_tensor_adam.module_id /tmp/tmpxft_000000b6_00000000-5_multi_tensor_adam.cpp4.ii	11,04%
+244	/usr/lib/gcc/x86_64-linux-gnu/11/cc1plus	-quiet -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -I /usr/local/cuda-12.1/bin/../targets/x86_64-linux/include -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D __CUDA_ARCH__=860 -D __CUDA_ARCH_LIST__=860 -D CUDA_DOUBLE_MATH_FUNCTIONS -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 /tmp/tmpxft_000000b6_00000000-6_multi_tensor_adam.cudafe1.cpp -quiet -dumpbase multi_tensor_adam.cuda.cpp -dumpbase-ext .cpp -m64 -mtune=generic -march=x86-64 -O3 -std=c++17 -fPIC -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccDUyHYu.s	7,52%
+220	/usr/lib/gcc/x86_64-linux-gnu/11/cc1plus	-E -quiet -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -I /usr/local/cuda-12.1/bin/../targets/x86_64-linux/include -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D __CUDA_ARCH__=860 -D __CUDA_ARCH_LIST__=860 -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_RELAXED_CONSTEXPR__ -D TORCH_EXTENSION_NAME=fused_adam -D TORCH_API_INCLUDE_EXTENSION_H -D PYBIND11_COMPILER_TYPE="_gcc" -D PYBIND11_STDLIB="_libstdcpp" -D PYBIND11_BUILD_ABI="_cxxabi1011" -D _GLIBCXX_USE_CXX11_ABI=0 -D __CUDA_NO_HALF_OPERATORS__ -D __CUDA_NO_HALF_CONVERSIONS__ -D __CUDA_NO_BFLOAT16_CONVERSIONS__ -D __CUDA_NO_HALF2_OPERATORS__ -D VERSION_GE_1_1 -D VERSION_GE_1_3 -D VERSION_GE_1_5 -D BF16_AVAILABLE -U __CUDA_NO_BFLOAT16_OPERATORS__ -U __CUDA_NO_BFLOAT162_OPERATORS__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=1 -D __CUDACC_VER_BUILD__=105 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=1 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 -include cuda_runtime.h /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu -o /tmp/tmpxft_000000b6_00000000-7_multi_tensor_adam.cpp1.ii -m64 -mtune=generic -march=x86-64 -std=c++17 -fPIC -O3 -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -dumpdir /tmp/ -dumpbase tmpxft_000000b6_00000000-7_multi_tensor_adam.cpp1.cu -dumpbase-ext .cu	1,54%
+206	/usr/lib/gcc/x86_64-linux-gnu/11/cc1plus	-E -quiet -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -I /usr/local/cuda-12.1/bin/../targets/x86_64-linux/include -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D __CUDA_ARCH_LIST__=860 -D __CUDACC__ -D __NVCC__ -D __CUDACC_RELAXED_CONSTEXPR__ -D TORCH_EXTENSION_NAME=fused_adam -D TORCH_API_INCLUDE_EXTENSION_H -D PYBIND11_COMPILER_TYPE="_gcc" -D PYBIND11_STDLIB="_libstdcpp" -D PYBIND11_BUILD_ABI="_cxxabi1011" -D _GLIBCXX_USE_CXX11_ABI=0 -D __CUDA_NO_HALF_OPERATORS__ -D __CUDA_NO_HALF_CONVERSIONS__ -D __CUDA_NO_BFLOAT16_CONVERSIONS__ -D __CUDA_NO_HALF2_OPERATORS__ -D VERSION_GE_1_1 -D VERSION_GE_1_3 -D VERSION_GE_1_5 -D BF16_AVAILABLE -U __CUDA_NO_BFLOAT16_OPERATORS__ -U __CUDA_NO_BFLOAT162_OPERATORS__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=1 -D __CUDACC_VER_BUILD__=105 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=1 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 -include cuda_runtime.h /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu -o /tmp/tmpxft_000000b6_00000000-5_multi_tensor_adam.cpp4.ii -m64 -mtune=generic -march=x86-64 -std=c++17 -fPIC -O3 -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -dumpdir /tmp/ -dumpbase tmpxft_000000b6_00000000-5_multi_tensor_adam.cpp4.cu -dumpbase-ext .cu	1,51%
+248	as	-I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam --gdwarf-5 --64 -o fused_adam_frontend.o /tmp/ccBSoPQt.s	0,84%
+265	/usr/bin/ld	-plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccMoAhBR.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -shared -z relro -o fused_adam.so /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/local/lib/python3.10/dist-packages/torch/lib -L/usr/local/cuda-12.1/lib64 -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/local/cuda/lib64/stubs -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. fused_adam_frontend.o multi_tensor_adam.cuda.o -lc10 -lc10_cuda -ltorch_cpu -ltorch_cuda -ltorch -ltorch_python -lcudart -lstdc++ -lm -lgcc_s -lc -lgcc_s /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o	0,58%
+230			0,09%
+252	as	-I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -I /usr/local/cuda-12.1/bin/../targets/x86_64-linux/include --64 -o multi_tensor_adam.cuda.o /tmp/ccDUyHYu.s	0,02%
+197			0,00%
+235			0,00%
+181	c++	-MMD -MF fused_adam_frontend.o.d -DTORCH_EXTENSION_NAME=fused_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -fPIC -std=c++17 -O3 -std=c++17 -g -Wno-reorder -DVERSION_GE_1_1 -DVERSION_GE_1_3 -DVERSION_GE_1_5 -DBF16_AVAILABLE -c /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/fused_adam_frontend.cpp -o fused_adam_frontend.o	0,00%
+240	gcc	-std=c++17 -D__CUDA_ARCH__=860 -D__CUDA_ARCH_LIST__=860 -c -x c++ -DCUDA_DOUBLE_MATH_FUNCTIONS -fPIC -O3 -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -I/usr/local/cuda-12.1/bin/../targets/x86_64-linux/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 -m64 /tmp/tmpxft_000000b6_00000000-6_multi_tensor_adam.cudafe1.cpp -o multi_tensor_adam.cuda.o	0,00%
+257	c++	fused_adam_frontend.o multi_tensor_adam.cuda.o -shared -L/usr/local/lib/python3.10/dist-packages/torch/lib -lc10 -lc10_cuda -ltorch_cpu -ltorch_cuda -ltorch -ltorch_python -L/usr/local/cuda-12.1/lib64 -lcudart -o fused_adam.so	0,00%
+216	gcc	-std=c++17 -D__CUDA_ARCH__=860 -D__CUDA_ARCH_LIST__=860 -E -x c++ -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__ -D__CUDACC_RELAXED_CONSTEXPR__ -fPIC -O3 -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -I/usr/local/cuda-12.1/bin/../targets/x86_64-linux/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 -D TORCH_EXTENSION_NAME=fused_adam -D TORCH_API_INCLUDE_EXTENSION_H -D PYBIND11_COMPILER_TYPE="_gcc" -D PYBIND11_STDLIB="_libstdcpp" -D PYBIND11_BUILD_ABI="_cxxabi1011" -D _GLIBCXX_USE_CXX11_ABI=0 -D __CUDA_NO_HALF_OPERATORS__ -D __CUDA_NO_HALF_CONVERSIONS__ -D __CUDA_NO_BFLOAT16_CONVERSIONS__ -D __CUDA_NO_HALF2_OPERATORS__ -D VERSION_GE_1_1 -D VERSION_GE_1_3 -D VERSION_GE_1_5 -D BF16_AVAILABLE -U __CUDA_NO_BFLOAT16_OPERATORS__ -U __CUDA_NO_BFLOAT162_OPERATORS__ -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=1 -D__CUDACC_VER_BUILD__=105 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=1 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h -m64 /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu -o /tmp/tmpxft_000000b6_00000000-7_multi_tensor_adam.cpp1.ii	0,00%
+202	gcc	-std=c++17 -D__CUDA_ARCH_LIST__=860 -E -x c++ -D__CUDACC__ -D__NVCC__ -D__CUDACC_RELAXED_CONSTEXPR__ -fPIC -O3 -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -I/usr/local/cuda-12.1/bin/../targets/x86_64-linux/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 -D TORCH_EXTENSION_NAME=fused_adam -D TORCH_API_INCLUDE_EXTENSION_H -D PYBIND11_COMPILER_TYPE="_gcc" -D PYBIND11_STDLIB="_libstdcpp" -D PYBIND11_BUILD_ABI="_cxxabi1011" -D _GLIBCXX_USE_CXX11_ABI=0 -D __CUDA_NO_HALF_OPERATORS__ -D __CUDA_NO_HALF_CONVERSIONS__ -D __CUDA_NO_BFLOAT16_CONVERSIONS__ -D __CUDA_NO_HALF2_OPERATORS__ -D VERSION_GE_1_1 -D VERSION_GE_1_3 -D VERSION_GE_1_5 -D BF16_AVAILABLE -U __CUDA_NO_BFLOAT16_OPERATORS__ -U __CUDA_NO_BFLOAT162_OPERATORS__ -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=1 -D__CUDACC_VER_BUILD__=105 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=1 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h -m64 /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu -o /tmp/tmpxft_000000b6_00000000-5_multi_tensor_adam.cpp4.ii	0,00%
+175	ninja	-v	0,00%
+261	/usr/lib/gcc/x86_64-linux-gnu/11/collect2	-plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccMoAhBR.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -shared -z relro -o fused_adam.so /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/local/lib/python3.10/dist-packages/torch/lib -L/usr/local/cuda-12.1/lib64 -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/local/cuda/lib64/stubs -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. fused_adam_frontend.o multi_tensor_adam.cuda.o -lc10 -lc10_cuda -ltorch_cpu -ltorch_cuda -ltorch -ltorch_python -lcudart -lstdc++ -lm -lgcc_s -lc -lgcc_s /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o	0,00%
+182	/usr/local/cuda-12.1/bin/nvcc	-DTORCH_EXTENSION_NAME=fused_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/includes -I/usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam -isystem /usr/local/lib/python3.10/dist-packages/torch/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -isystem /usr/local/lib/python3.10/dist-packages/torch/include/TH -isystem /usr/local/lib/python3.10/dist-packages/torch/include/THC -isystem /usr/local/cuda-12.1/include -isystem /usr/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr -gencode arch=compute_86,code=compute_86 -gencode arch=compute_86,code=sm_86 --compiler-options -fPIC -O3 -DVERSION_GE_1_1 -DVERSION_GE_1_3 -DVERSION_GE_1_5 -lineinfo --use_fast_math -gencode arch=compute_86,code=sm_86 -gencode arch=compute_86,code=compute_86 -DBF16_AVAILABLE -U__CUDA_NO_BFLOAT16_OPERATORS__ -U__CUDA_NO_BFLOAT162_OPERATORS__ -std c++17 -c /usr/local/lib/python3.10/dist-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu -o multi_tensor_adam.cuda.o	0,00%
+190			0,00%
+171			0,00%
+163			0,00%
+140			0,00%
+135			0,00%
+131			0,00%
+167			0,00%
+Thread summary
+Information about 135 threads (that have been active at least once) has been captured during the profiling session.
+Information about idle threads is not represented here.
+
+ The threads CPU utilization is inferred from OS runtime libraries traces. It is inaccurate.
+
+Process ID	Thread ID	Name	Estimated CPU utilization
+189	189	cc1plus	32,98%
+88	88	python	23,82%
+225	225	cicc	11,28%
+211	211	cudafe++	11,04%
+244	244	cc1plus	7,52%
+88	273	python	4,96%
+220	220	cc1plus	1,54%
+206	206	cc1plus	1,51%
+88	272	NCCL Progress 0	1,42%
+88	161	NCCL Progress 0	1,30%
+248	248	as	0,84%
+265	265	ld	0,58%
+88	148	python	0,20%
+88	159	python	0,20%
+88	150	python	0,14%
+Information about 61 threads with CPU utilization below 0,10% has been hidden.
+
+ There were no samples collected from some threads (perhaps they were idle). Such threads are not displayed.
+
+CPU info
+CPU core	Socket	Core type	Max frequency	MPIDR	Performance / Efficient (P/E)
+#0	#0	Unknown	4,00 GHz	none	none
+#1	#0	Unknown	4,00 GHz	none	none
+#2	#0	Unknown	4,00 GHz	none	none
+#3	#0	Unknown	4,00 GHz	none	none
+#4	#0	Unknown	4,00 GHz	none	none
+#5	#0	Unknown	4,00 GHz	none	none
+#6	#0	Unknown	4,00 GHz	none	none
+#7	#0	Unknown	4,00 GHz	none	none
+#8	#0	Unknown	4,00 GHz	none	none
+#9	#0	Unknown	4,00 GHz	none	none
+#10	#0	Unknown	4,00 GHz	none	none
+#11	#0	Unknown	4,00 GHz	none	none
+#12	#0	Unknown	4,00 GHz	none	none
+#13	#0	Unknown	4,00 GHz	none	none
+#14	#0	Unknown	4,00 GHz	none	none
+#15	#0	Unknown	4,00 GHz	none	none
+#16	#0	Unknown	4,00 GHz	none	none
+#17	#0	Unknown	4,00 GHz	none	none
+#18	#0	Unknown	4,00 GHz	none	none
+#19	#0	Unknown	4,00 GHz	none	none
+#20	#0	Unknown	4,00 GHz	none	none
+#21	#0	Unknown	4,00 GHz	none	none
+#22	#0	Unknown	4,00 GHz	none	none
+#23	#0	Unknown	4,00 GHz	none	none
+#24	#0	Unknown	4,00 GHz	none	none
+#25	#0	Unknown	4,00 GHz	none	none
+#26	#0	Unknown	4,00 GHz	none	none
+#27	#0	Unknown	4,00 GHz	none	none
+#28	#0	Unknown	4,00 GHz	none	none
+#29	#0	Unknown	4,00 GHz	none	none
+GPU info
+NVIDIA A10
+Chip Name	GA102
+SM Count	72
+L2 Cache Size	6,00 MiB
+Memory Bandwidth	558,88 GiB/s
+Memory Size	22,06 GiB
+Core Clock	1,70 GHz
+Bus Location	0000:00:04.0
+UUID	44eb0836-0cb1-1131-f324-67648aa7da9b
+GSP firmware version	580.82.07
+Video accelerator tracing	Supported
+NIC info
+No NVIDIA NICs were detected
+OpenFabrics Driver
+OFED (OpenFabrics Enterprise Distribution) version: OFED is not detected.
+
+
+Analysis options
+Collect CPU IP samples	On
+Sampling period	2.000.000 events/sample
+CPU IP samples / backtrace	4
+CPU profiling scope	process-tree
+Collect CPU context switch trace	On
+Collect OS runtime libraries trace	On (skip below 1 μs)
+Collect CUDA trace	On
+Collect CUDA's GPU memory usage	On
+CUDA Event Trace Mode	Off
+CUDA Graph Trace Granularity	Graph
+Trace CUDA graphs launched from device codes	On
+Collect NVTX trace	On
+Collect backtraces	On
+Collect OS runtime libraries backtraces	On (skip below 80 μs)
+Collect cuDNN trace	On
+Collect cuBLAS trace	On
+Backtracing algorithm	Use DWARF debug information
+Include child processes	On
+NVIDIA Nsight Systems information
+Report captured with	2025.6.1.190-256136895201v0
+Report imported with	2025.6.1.190-256136895201v0
+Last saved with	2025.6.1.190-256136895201v0

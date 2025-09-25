@@ -1,0 +1,233 @@
+Profiling session duration: 00:29.727
+Report file	./fsdp_ws2_rank0_20260106_195929.nsys-rep
+Report size	9.65 MiB
+Report capture time	1/6/2026, 19:59:30
+Number of events collected	569.413
+Total number of threads	55
+Host computer	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-2
+Imported from	/tmp/nsys-report-f5d2.qdstrm
+Import host computer	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-2
+Session activities	
+Configuration: nsys profile --output=/results/profiles/fsdp_ws2_rank0_20260106_195929 --trace=cuda,nvtx,osrt,cudnn,cublas --cuda-memory-usage=true --sample=cpu --cpuctxsw=process-tree --force-overwrite=true python -u /app/benchmarking/train_harness.py --strategy fsdp --world-size 2 --rank 0 --local-rank 0 --master-addr 10.0.10.164 --master-port 29500 --seq-len 2048 --tier A --steps 30 --warmup-steps 5 --per-device-batch 1 --grad-accum 4 --results-dir /results --synthetic --fsdp-config /app/configs/fsdp/fsdp_config.yaml. See Analysis options
+Launch: python -u /app/benchmarking/train_harness.py --strategy fsdp --world-size 2 --rank 0 --local-rank 0 --master-addr 10.0.10.164 --master-port 29500 --seq-len 2048 --tier A --steps 30 --warmup-steps 5 --per-device-batch 1 --grad-accum 4 --results-dir /results --synthetic --fsdp-config /app/configs/fsdp/fsdp_config.yaml
+Start: Profiling is started from nsys (56) (CLI)
+Process exit: With exit code 0
+Stop: Stopped when last profiled process exited
+ Show report file in folder
+
+
+
+oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-2 (0:0)
+Target
+Hostname	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-2
+Local time at t=0	2026-01-06T20:59:30.190
+UTC time at t=0	2026-01-06T19:59:30.190Z
+Platform	Linux
+OS	Ubuntu 22.04.3 LTS
+Hardware platform	x86_64
+Serial number	Local (CLI)
+CPU description	Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz
+GPU descriptions	NVIDIA A10
+NVIDIA driver version	580.82.07
+Max EMC frequency	1,60 GHz
+CPU context switch	supported
+GPU context switch	supported
+Guest VM id	0
+Tunnel traffic through SSH	no
+Timestamp counter	not supported
+Linux paranoid level	2
+System UID	pid:[4026533323]
+Profiling session UUID	c12833dc-4535-416a-9936-6dd272bfc415
+Target name	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-2
+Process summary
+ The processes CPU utilization is inferred from OS runtime libraries traces. It is inaccurate.
+
+Process ID	Name	Arguments	Estimated CPU utilization
+88	python	-u /app/benchmarking/train_harness.py --strategy fsdp --world-size 2 --rank 0 --local-rank 0 --master-addr 10.0.10.164 --master-port 29500 --seq-len 2048 --tier A --steps 30 --warmup-steps 5 --per-device-batch 1 --grad-accum 4 --results-dir /results --synthetic --fsdp-config /app/configs/fsdp/fsdp_config.yaml	100,00%
+140			0,00%
+135			0,00%
+131			0,00%
+Thread summary
+Information about 55 threads (that have been active at least once) has been captured during the profiling session.
+Information about idle threads is not represented here.
+
+ The threads CPU utilization is inferred from OS runtime libraries traces. It is inaccurate.
+
+Process ID	Thread ID	Name	Estimated CPU utilization
+88	88	python	48,94%
+88	157	NCCL Progress 0	26,34%
+88	158	python	24,26%
+88	155	python	0,33%
+Information about 12 threads with CPU utilization below 0,10% has been hidden.
+
+ There were no samples collected from some threads (perhaps they were idle). Such threads are not displayed.
+
+Environment Variables
+Process 88 has the following environment variables:
+
+Name	Value
+BENCH_MASTER_PORT	tcp://10.96.193.9:29500
+BENCH_MASTER_PORT_29500_TCP	tcp://10.96.193.9:29500
+BENCH_MASTER_PORT_29500_TCP_ADDR	10.96.193.9
+BENCH_MASTER_PORT_29500_TCP_PORT	29500
+BENCH_MASTER_PORT_29500_TCP_PROTO	tcp
+BENCH_MASTER_SERVICE_HOST	10.96.193.9
+BENCH_MASTER_SERVICE_PORT	29500
+BENCH_MASTER_SERVICE_PORT_DIST	29500
+CUDA_HOME	/usr/local/cuda-12.1
+CUDA_VERSION	12.1.1
+DEBIAN_FRONTEND	noninteractive
+DISABLE_TELEMETRY	1
+ENABLE_PROFILING	1
+GRAD_ACCUM	4
+HF_DATASETS_OFFLINE	1
+HF_HUB_OFFLINE	1
+HOME	/root
+HOSTNAME	oke-cwp76wx7b3q-nk64tme3h6a-shqhiwqemwq-2
+KUBERNETES_PORT	tcp://10.96.0.1:443
+KUBERNETES_PORT_12250_TCP	tcp://10.96.0.1:12250
+KUBERNETES_PORT_12250_TCP_ADDR	10.96.0.1
+KUBERNETES_PORT_12250_TCP_PORT	12250
+KUBERNETES_PORT_12250_TCP_PROTO	tcp
+KUBERNETES_PORT_443_TCP	tcp://10.96.0.1:443
+KUBERNETES_PORT_443_TCP_ADDR	10.96.0.1
+KUBERNETES_PORT_443_TCP_PORT	443
+KUBERNETES_PORT_443_TCP_PROTO	tcp
+KUBERNETES_SERVICE_HOST	10.96.0.1
+KUBERNETES_SERVICE_PORT	443
+KUBERNETES_SERVICE_PORT_HTTPS	443
+KUBERNETES_SERVICE_PORT_PROXYMUX	12250
+LD_LIBRARY_PATH	/usr/local/cuda-12.1/lib64:/usr/local/nvidia/lib:/usr/local/nvidia/lib64
+LD_PRELOAD	{}
+LIBRARY_PATH	/usr/local/cuda/lib64/stubs
+LOCAL_RANK	0
+MASTER_ADDR	10.0.10.164
+MASTER_PORT	29500
+NCCL_ASYNC_ERROR_HANDLING	1
+NCCL_DEBUG	INFO
+NCCL_IB_DISABLE	1
+NCCL_P2P_DISABLE	0
+NCCL_SOCKET_IFNAME	ens3
+NCCL_VERSION	2.17.1-1
+NSYS_OUTPUT_DIR	/results/profiles
+NSYS_TRACE_OPTIONS	cuda,nvtx,osrt,cudnn,cublas
+NVARCH	x86_64
+NVIDIA_CTK_LIBCUDA_DIR	/usr/lib64
+NVIDIA_DRIVER_CAPABILITIES	compute,utility
+NVIDIA_PRODUCT_NAME	CUDA
+NVIDIA_VISIBLE_DEVICES	void
+NV_CUDA_COMPAT_PACKAGE	cuda-compat-12-1
+NV_CUDA_CUDART_DEV_VERSION	12.1.105-1
+NV_CUDA_CUDART_VERSION	12.1.105-1
+NV_CUDA_LIB_VERSION	12.1.1-1
+NV_CUDA_NSIGHT_COMPUTE_VERSION	12.1.1-1
+NV_CUDNN_PACKAGE_NAME	libcudnn8
+NV_CUDNN_VERSION	8.9.0.131
+NV_LIBCUBLAS_DEV_PACKAGE_NAME	libcublas-dev-12-1
+NV_LIBCUBLAS_DEV_VERSION	12.1.3.1-1
+NV_LIBCUBLAS_PACKAGE_NAME	libcublas-12-1
+NV_LIBCUBLAS_VERSION	12.1.3.1-1
+NV_LIBCUSPARSE_DEV_VERSION	12.1.0.106-1
+NV_LIBCUSPARSE_VERSION	12.1.0.106-1
+NV_LIBNCCL_DEV_PACKAGE_NAME	libnccl-dev
+NV_LIBNCCL_DEV_PACKAGE_VERSION	2.17.1-1
+NV_LIBNCCL_PACKAGE_NAME	libnccl2
+NV_LIBNCCL_PACKAGE_VERSION	2.17.1-1
+NV_LIBNPP_DEV_VERSION	12.1.0.40-1
+NV_LIBNPP_VERSION	12.1.0.40-1
+NV_NVML_DEV_VERSION	12.1.105-1
+NV_NVPROF_VERSION	12.1.105-1
+NV_NVTX_VERSION	12.1.105-1
+PATH	/opt/nvidia/nsight-systems/2025.6.1/bin:/usr/local/cuda-12.1/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+PER_DEVICE_BATCH	1
+POD_IP	10.0.10.164
+PWD	/app
+PYTHONDONTWRITEBYTECODE	1
+PYTHONUNBUFFERED	1
+RANK	0
+RESULTS_DIR	/results
+SEQ_LEN	2048
+SHLVL	1
+STEPS	30
+STRATEGY	fsdp
+SYNTHETIC	true
+TERM	xterm
+TIER	A
+TORCH_DISTRIBUTED_DEBUG	DETAIL
+TORCH_NCCL_BLOCKING_WAIT	1
+TRANSFORMERS_OFFLINE	1
+WARMUP_STEPS	5
+WORLD_SIZE	2
+CPU info
+CPU core	Socket	Core type	Max frequency	MPIDR	Performance / Efficient (P/E)
+#0	#0	Unknown	4,00 GHz	none	none
+#1	#0	Unknown	4,00 GHz	none	none
+#2	#0	Unknown	4,00 GHz	none	none
+#3	#0	Unknown	4,00 GHz	none	none
+#4	#0	Unknown	4,00 GHz	none	none
+#5	#0	Unknown	4,00 GHz	none	none
+#6	#0	Unknown	4,00 GHz	none	none
+#7	#0	Unknown	4,00 GHz	none	none
+#8	#0	Unknown	4,00 GHz	none	none
+#9	#0	Unknown	4,00 GHz	none	none
+#10	#0	Unknown	4,00 GHz	none	none
+#11	#0	Unknown	4,00 GHz	none	none
+#12	#0	Unknown	4,00 GHz	none	none
+#13	#0	Unknown	4,00 GHz	none	none
+#14	#0	Unknown	4,00 GHz	none	none
+#15	#0	Unknown	4,00 GHz	none	none
+#16	#0	Unknown	4,00 GHz	none	none
+#17	#0	Unknown	4,00 GHz	none	none
+#18	#0	Unknown	4,00 GHz	none	none
+#19	#0	Unknown	4,00 GHz	none	none
+#20	#0	Unknown	4,00 GHz	none	none
+#21	#0	Unknown	4,00 GHz	none	none
+#22	#0	Unknown	4,00 GHz	none	none
+#23	#0	Unknown	4,00 GHz	none	none
+#24	#0	Unknown	4,00 GHz	none	none
+#25	#0	Unknown	4,00 GHz	none	none
+#26	#0	Unknown	4,00 GHz	none	none
+#27	#0	Unknown	4,00 GHz	none	none
+#28	#0	Unknown	4,00 GHz	none	none
+#29	#0	Unknown	4,00 GHz	none	none
+GPU info
+NVIDIA A10
+Chip Name	GA102
+SM Count	72
+L2 Cache Size	6,00 MiB
+Memory Bandwidth	558,88 GiB/s
+Memory Size	22,06 GiB
+Core Clock	1,70 GHz
+Bus Location	0000:00:04.0
+UUID	b582c46b-5cf5-0295-58e1-dd0d5e3d2ae3
+GSP firmware version	580.82.07
+Video accelerator tracing	Supported
+NIC info
+No NVIDIA NICs were detected
+OpenFabrics Driver
+OFED (OpenFabrics Enterprise Distribution) version: OFED is not detected.
+
+
+Analysis options
+Collect CPU IP samples	On
+Sampling period	2.000.000 events/sample
+CPU IP samples / backtrace	4
+CPU profiling scope	process-tree
+Collect CPU context switch trace	On
+Collect OS runtime libraries trace	On (skip below 1 μs)
+Collect CUDA trace	On
+Collect CUDA's GPU memory usage	On
+CUDA Event Trace Mode	Off
+CUDA Graph Trace Granularity	Graph
+Trace CUDA graphs launched from device codes	On
+Collect NVTX trace	On
+Collect backtraces	On
+Collect OS runtime libraries backtraces	On (skip below 80 μs)
+Collect cuDNN trace	On
+Collect cuBLAS trace	On
+Backtracing algorithm	Use DWARF debug information
+Include child processes	On
+NVIDIA Nsight Systems information
+Report captured with	2025.6.1.190-256136895201v0
+Report imported with	2025.6.1.190-256136895201v0
+Last saved with	2025.6.1.190-256136895201v0

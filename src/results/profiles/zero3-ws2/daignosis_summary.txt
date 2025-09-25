@@ -1,0 +1,520 @@
+Messages
+Source	Process ID	Time	Description
+Information	Daemon		-00:00.039	
+Dwarf backtraces collected.
+Information	Daemon		-00:00.039	
+Event 'Reference Cycles', with sampling period 2000000, used to trigger process-tree CPU IP sample collection.
+Error	Daemon		-00:00.000	
+Sampling data cannot be collected. Unable to allocate enough memory for collection buffers. This issue may happen during multiple concurrent collections that are configured to collect sampling data.
+Error	Daemon		-00:00.000	
+Unable to configure the collection of CPU IP/backtrace samples, context switch data, or event sampling data. Try the 'nsys status --environment' command to learn more.
+Information	Analysis		00:00.000	
+Profiling has started.
+Information	Daemon	88	00:00.000	
+Process was launched by the profiler, see /tmp/nvidia/nsight_systems/quadd_session_1077/streams/pid_88_stdout.log and stderr.log for program output
+Information	Injection	88	00:00.006	
+Common injection library initialized successfully.
+Information	Injection	88	00:00.012	
+OS runtime libraries injection initialized successfully.
+Warning	Analysis		00:00.163	
+No MMAP events were received for process with pid 181 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.163	
+No MMAP events were received for process with pid 175 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.163	
+No MMAP events were received for process with pid 163 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.163	
+No MMAP events were received for process with pid 190 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.164	
+No MMAP events were received for process with pid 261 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.164	
+No MMAP events were received for process with pid 182 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.164	
+No MMAP events were received for process with pid 189 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.164	
+No MMAP events were received for process with pid 244 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.164	
+No MMAP events were received for process with pid 257 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.165	
+No MMAP events were received for process with pid 202 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.165	
+No MMAP events were received for process with pid 240 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.166	
+No MMAP events were received for process with pid 216 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.167	
+No MMAP events were received for process with pid 265 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.167	
+No MMAP events were received for process with pid 206 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.168	
+No MMAP events were received for process with pid 220 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.171	
+No MMAP events were received for process with pid 88 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.183	
+No MMAP events were received for process with pid 248 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.186	
+No MMAP events were received for process with pid 211 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Warning	Analysis		00:00.186	
+No MMAP events were received for process with pid 225 before attempting to resolve symbol. This might cause symbols to remain unresolved for the process.
+Information	Injection	88	00:00.490	
+cuDNN injection initialized successfully.
+Warning	Analysis		00:01.331	
+Scheduling information is absent. The thread activity is deduced based on OS runtime libraries traces. This is inaccurate and does not take into account asynchronous interrupts and exception faults.
+Warning	Analysis	265	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	252	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	244	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	171	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	216	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	240	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	248	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	225	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	202	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	206	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	220	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	197	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	181	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	131	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Information	Analysis	88	00:01.331	
+Number of NVTX events collected: 170.717.
+Warning	Analysis	230	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	175	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	140	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	167	00:01.331	
+Not all NVTX events might have been collected.
+Warning	Analysis	167	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	189	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	163	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	190	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	257	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	261	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	135	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	182	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	235	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	211	00:01.331	
+No NVTX events collected. Does the process use NVTX?
+Warning	Analysis	265	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	265	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	252	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	252	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	244	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	244	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	171	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	171	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	216	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	216	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	240	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	240	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	248	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	248	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	225	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	225	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	202	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	202	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	206	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	206	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	220	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	220	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	197	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	197	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	181	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	181	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	131	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	131	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Information	Analysis	88	00:01.331	
+Number of CUDA events collected: 304.923.
+Warning	Analysis	230	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	230	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	175	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	175	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	140	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	140	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	167	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	167	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	189	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	189	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	163	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	163	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	190	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	190	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	257	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	257	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	261	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	261	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	135	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	135	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	182	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	182	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	235	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	235	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Warning	Analysis	211	00:01.331	
+CUDA profiling might have not been started correctly.
+Warning	Analysis	211	00:01.331	
+No CUDA events collected. Does the process use CUDA?
+Information	Analysis	265	00:01.331	
+Number of OS runtime libraries events collected: 1.750.
+Information	Analysis	252	00:01.331	
+Number of OS runtime libraries events collected: 70.
+Information	Analysis	244	00:01.331	
+Number of OS runtime libraries events collected: 452.
+Information	Analysis	171	00:01.331	
+Number of OS runtime libraries events collected: 4.
+Information	Analysis	216	00:01.331	
+Number of OS runtime libraries events collected: 38.
+Information	Analysis	240	00:01.331	
+Number of OS runtime libraries events collected: 60.
+Information	Analysis	248	00:01.331	
+Number of OS runtime libraries events collected: 3.198.
+Information	Analysis	225	00:01.331	
+Number of OS runtime libraries events collected: 6.045.
+Information	Analysis	202	00:01.331	
+Number of OS runtime libraries events collected: 38.
+Information	Analysis	206	00:01.331	
+Number of OS runtime libraries events collected: 24.643.
+Information	Analysis	220	00:01.331	
+Number of OS runtime libraries events collected: 25.193.
+Information	Analysis	197	00:01.331	
+Number of OS runtime libraries events collected: 33.
+Information	Analysis	181	00:01.331	
+Number of OS runtime libraries events collected: 60.
+Warning	Analysis	131	00:01.331	
+No OS runtime libraries events collected. Does the process use OS runtime libraries?
+Information	Analysis	88	00:01.331	
+Number of OS runtime libraries events collected: 337.740.
+Information	Analysis	230	00:01.331	
+Number of OS runtime libraries events collected: 33.
+Information	Analysis	175	00:01.331	
+Number of OS runtime libraries events collected: 57.
+Information	Analysis	140	00:01.331	
+Number of OS runtime libraries events collected: 4.
+Warning	Analysis	167	00:01.331	
+OS runtime libraries profiling might have not been started correctly.
+Warning	Analysis	167	00:01.331	
+No OS runtime libraries events collected. Does the process use OS runtime libraries?
+Information	Analysis	189	00:01.331	
+Number of OS runtime libraries events collected: 35.560.
+Information	Analysis	163	00:01.331	
+Number of OS runtime libraries events collected: 15.
+Information	Analysis	190	00:01.331	
+Number of OS runtime libraries events collected: 38.
+Information	Analysis	257	00:01.331	
+Number of OS runtime libraries events collected: 60.
+Information	Analysis	261	00:01.331	
+Number of OS runtime libraries events collected: 81.
+Information	Analysis	135	00:01.331	
+Number of OS runtime libraries events collected: 1.
+Information	Analysis	182	00:01.331	
+Number of OS runtime libraries events collected: 21.
+Information	Analysis	235	00:01.331	
+Number of OS runtime libraries events collected: 9.
+Information	Analysis	211	00:01.331	
+Number of OS runtime libraries events collected: 7.635.
+Warning	Analysis	265	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	265	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	252	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	252	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	244	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	244	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	171	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	171	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	216	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	216	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	240	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	240	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	248	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	248	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	225	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	225	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	202	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	202	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	206	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	206	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	220	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	220	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	197	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	197	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	181	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	181	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	131	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	131	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	88	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	88	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	230	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	230	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	175	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	175	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	140	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	140	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	167	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	167	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	189	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	189	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	163	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	163	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	190	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	190	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	257	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	257	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	261	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	261	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	135	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	135	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	182	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	182	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	235	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	235	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Warning	Analysis	211	00:01.331	
+cuBLAS profiling might have not been started correctly.
+Warning	Analysis	211	00:01.331	
+No cuBLAS events collected. Does the process use cuBLAS?
+Information	Injection	131	00:02.263	
+Common injection library initialized successfully.
+Information	Injection	131	00:02.269	
+OS runtime libraries injection initialized successfully.
+Information	Injection	135	00:02.328	
+Common injection library initialized successfully.
+Information	Injection	135	00:02.334	
+OS runtime libraries injection initialized successfully.
+Information	Injection	140	00:02.431	
+Common injection library initialized successfully.
+Information	Injection	140	00:02.437	
+OS runtime libraries injection initialized successfully.
+Information	Injection	88	00:02.653	
+Buffers holding CUDA trace data will be flushed on CudaProfilerStop() call. See --flush-on-cudaprofilerstop to control this behavior.
+Information	Injection	88	00:02.667	
+Loaded CUPTI library: /opt/nvidia/nsight-systems-cli/2025.6.1/target-linux-x64/libcupti.so.13.1
+Information	Injection	88	00:02.745	
+Enabling trace for device graph launch
+Information	Injection	88	00:02.754	
+CUDA injection initialized successfully.
+Information	Injection	88	01:13.496	
+NVTX injection initialized successfully.
+Information	Injection	163	01:14.291	
+Common injection library initialized successfully.
+Information	Injection	163	01:14.298	
+OS runtime libraries injection initialized successfully.
+Information	Injection	167	01:14.357	
+Common injection library initialized successfully.
+Information	Injection	171	01:14.420	
+Common injection library initialized successfully.
+Information	Injection	171	01:14.426	
+OS runtime libraries injection initialized successfully.
+Information	Injection	175	01:14.485	
+Common injection library initialized successfully.
+Information	Injection	175	01:14.492	
+OS runtime libraries injection initialized successfully.
+Information	Injection	181	01:14.602	
+Common injection library initialized successfully.
+Information	Injection	182	01:14.603	
+Common injection library initialized successfully.
+Information	Injection	181	01:14.608	
+OS runtime libraries injection initialized successfully.
+Information	Injection	182	01:14.609	
+OS runtime libraries injection initialized successfully.
+Information	Injection	189	01:14.666	
+Common injection library initialized successfully.
+Information	Injection	190	01:14.667	
+Common injection library initialized successfully.
+Information	Injection	189	01:14.673	
+OS runtime libraries injection initialized successfully.
+Information	Injection	190	01:14.673	
+OS runtime libraries injection initialized successfully.
+Information	Injection	197	01:14.731	
+Common injection library initialized successfully.
+Information	Injection	197	01:14.737	
+OS runtime libraries injection initialized successfully.
+Information	Injection	202	01:14.849	
+Common injection library initialized successfully.
+Information	Injection	202	01:14.855	
+OS runtime libraries injection initialized successfully.
+Information	Injection	206	01:14.911	
+Common injection library initialized successfully.
+Information	Injection	206	01:14.917	
+OS runtime libraries injection initialized successfully.
+Information	Injection	211	01:16.031	
+Common injection library initialized successfully.
+Information	Injection	211	01:16.037	
+OS runtime libraries injection initialized successfully.
+Information	Injection	216	01:23.083	
+Common injection library initialized successfully.
+Information	Injection	216	01:23.089	
+OS runtime libraries injection initialized successfully.
+Information	Injection	220	01:23.146	
+Common injection library initialized successfully.
+Information	Injection	220	01:23.152	
+OS runtime libraries injection initialized successfully.
+Information	Injection	225	01:24.286	
+Common injection library initialized successfully.
+Information	Injection	225	01:24.294	
+OS runtime libraries injection initialized successfully.
+Information	Injection	230	01:31.466	
+Common injection library initialized successfully.
+Information	Injection	230	01:31.471	
+OS runtime libraries injection initialized successfully.
+Information	Injection	235	01:31.658	
+Common injection library initialized successfully.
+Information	Injection	235	01:31.664	
+OS runtime libraries injection initialized successfully.
+Information	Injection	240	01:31.773	
+Common injection library initialized successfully.
+Information	Injection	240	01:31.779	
+OS runtime libraries injection initialized successfully.
+Information	Injection	244	01:31.835	
+Common injection library initialized successfully.
+Information	Injection	244	01:31.842	
+OS runtime libraries injection initialized successfully.
+Information	Injection	248	01:35.363	
+Common injection library initialized successfully.
+Information	Injection	248	01:35.370	
+OS runtime libraries injection initialized successfully.
+Information	Injection	252	01:36.597	
+Common injection library initialized successfully.
+Information	Injection	252	01:36.603	
+OS runtime libraries injection initialized successfully.
+Information	Injection	257	01:36.732	
+Common injection library initialized successfully.
+Information	Injection	257	01:36.737	
+OS runtime libraries injection initialized successfully.
+Information	Injection	261	01:36.794	
+Common injection library initialized successfully.
+Information	Injection	261	01:36.800	
+OS runtime libraries injection initialized successfully.
+Information	Injection	265	01:36.857	
+Common injection library initialized successfully.
+Information	Injection	265	01:36.864	
+OS runtime libraries injection initialized successfully.
+Information	Injection	88	02:00.328	
+Number of CUPTI events produced: 439.502, CUPTI buffers: 50.
+Information	Injection	88	02:00.328	
+CUDA hardware tracing is not supported on this system. A legacy (software instrumented) trace was collected instead.
+Information	Analysis		02:00.509	
+Profiling has stopped.
